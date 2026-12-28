@@ -1,0 +1,6 @@
+{
+  "name": "Essenciale Odontologia",
+  "description": "Clínica odontológica em Neópolis, Natal - RN. Atendimento acolhedor com a Dra. Patrícia Souza. Agende sua consulta pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
